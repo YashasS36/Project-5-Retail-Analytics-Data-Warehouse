@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Price
+P001,Laptop,Electronics,60000
+P002,Mobile,Electronics,25000
+P003,Tablet,Electronics,20000
+P004,Headphones,Accessories,3000
+P005,Keyboard,Accessories,1500
+P006,Mouse,Accessories,1000
+P007,Monitor,Electronics,12000
+P008,Printer,Electronics,8000
+P009,Speaker,Accessories,2500
+P010,Webcam,Accessories,2000

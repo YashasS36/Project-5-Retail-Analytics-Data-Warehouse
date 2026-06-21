@@ -1,0 +1,13 @@
+Order_ID,Customer_ID,Order_Date,Customer_Name,City,Region,Product_ID,Quantity,Product_Name,Category,Price,Revenue
+O001,C001,2025-01-05,Rahul Sharma,Bangalore,South,P001,1,Laptop,Electronics,60000,60000
+O001,C001,2025-01-05,Rahul Sharma,Bangalore,South,P004,2,Headphones,Accessories,3000,6000
+O002,C002,2025-01-10,Priya Verma,Mumbai,West,P002,1,Mobile,Electronics,25000,25000
+O003,C003,2025-02-12,Amit Singh,Delhi,North,P003,1,Tablet,Electronics,20000,20000
+O004,C004,2025-02-20,Neha Patel,Ahmedabad,West,P005,3,Keyboard,Accessories,1500,4500
+O005,C005,2025-03-05,Arjun Kumar,Chennai,South,P007,2,Monitor,Electronics,12000,24000
+O006,C006,2025-03-15,Sneha Rao,Hyderabad,South,P008,1,Printer,Electronics,8000,8000
+O007,C007,2025-04-02,Rohit Jain,Pune,West,P001,1,Laptop,Electronics,60000,60000
+O008,C008,2025-04-18,Kavya Nair,Kochi,South,P009,4,Speaker,Accessories,2500,10000
+O009,C009,2025-05-10,Vikram Shah,Surat,West,P010,2,Webcam,Accessories,2000,4000
+O010,C010,2025-05-20,Anjali Gupta,Delhi,North,P002,1,Mobile,Electronics,25000,25000
+O010,C010,2025-05-20,Anjali Gupta,Delhi,North,P006,2,Mouse,Accessories,1000,2000
